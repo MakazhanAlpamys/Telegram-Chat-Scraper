@@ -1,0 +1,36 @@
+# Credentials & sessions — NEVER commit these
+tg_creds.json
+*.session
+*.session-journal
+.env
+.env.local
+
+# Scraped data (potentially sensitive)
+data/users*.json
+data/chats_*.json
+data/verified_chats.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

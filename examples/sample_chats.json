@@ -1,0 +1,44 @@
+{
+  "scraped_at": "2026-05-27 22:45:56",
+  "min_members": 1000,
+  "total_checked": 122,
+  "total_verified": 4,
+  "groups": [
+    {
+      "username": "natural_language_processing",
+      "title": "Natural Language Processing",
+      "description": "Russian-speaking NLP chat: Q&A, news, events, jobs.",
+      "members": 6983,
+      "online": 2865,
+      "is_group": true,
+      "tme_status": "6 983 members, 2 865 online"
+    },
+    {
+      "username": "datasciencechat",
+      "title": "Data Science Chat",
+      "description": "Practical Data Science discussions.",
+      "members": 4726,
+      "online": 1838,
+      "is_group": true,
+      "tme_status": "4 726 members, 1 838 online"
+    },
+    {
+      "username": "PyData_chat",
+      "title": "PyData",
+      "description": "Python for data analysis.",
+      "members": 3256,
+      "online": 997,
+      "is_group": true,
+      "tme_status": "3 256 members, 997 online"
+    },
+    {
+      "username": "startupchat",
+      "title": "Startup Chat",
+      "description": "Founders and AI startups discussions.",
+      "members": 4032,
+      "online": 1171,
+      "is_group": true,
+      "tme_status": "4 032 members, 1 171 online"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "scraped_at": "2026-05-27 20:33:10",
+  "targets": ["natural_language_processing"],
+  "modes": ["recent", "aggressive", "messages"],
+  "elapsed_sec": 187.4,
+  "total_unique": 6950,
+  "per_chat": [
+    {
+      "chat": "natural_language_processing",
+      "title": "Natural Language Processing",
+      "is_megagroup": true,
+      "modes": {
+        "recent": {"added": 198, "elapsed": 6.2},
+        "aggressive": {"added": 6643, "elapsed": 134.8},
+        "messages": {"added": 109, "elapsed": 46.4}
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": 100000001,
+      "username": "example_user_1",
+      "first_name": "Alex",
+      "last_name": null,
+      "phone": null,
+      "is_bot": false,
+      "is_premium": true,
+      "lang_code": "en",
+      "status": "recently",
+      "last_seen": null,
+      "chats": ["natural_language_processing"],
+      "sources": ["recent", "search:a", "from_message"]
+    },
+    {
+      "id": 100000002,
+      "username": "example_user_2",
+      "first_name": "Maria",
+      "last_name": "S.",
+      "phone": null,
+      "is_bot": false,
+      "is_premium": false,
+      "lang_code": null,
+      "status": "online",
+      "last_seen": "2026-05-27T20:31:05+00:00",
+      "chats": ["natural_language_processing"],
+      "sources": ["search:m"]
+    },
+    {
+      "id": 100000003,
+      "username": null,
+      "first_name": "John",
+      "last_name": null,
+      "phone": null,
+      "is_bot": false,
+      "is_premium": false,
+      "lang_code": null,
+      "status": "last_week",
+      "last_seen": null,
+      "chats": ["natural_language_processing"],
+      "sources": ["search:j", "from_message"]
+    }
+  ]
+}
